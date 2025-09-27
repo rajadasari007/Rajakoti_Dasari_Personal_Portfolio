@@ -1,0 +1,17 @@
+title: <p align="center"> Rajkoti </p>
+logo: /assets/img/logo.png
+
+description:
+  <p align="center">
+  <a href="pdf/resume.pdf">Resume</a> |
+  <a href="https://www.linkedin.com/in/raj-d-a926b0237/">LinkedIn</a> |
+  <a href="https://github.com/KollaNeeraja">GitHub</a>
+ 
+  <br>  
+  I'm working on Data Engineer, Machine learning & NLP related problems.
+  <br>
+  </p>
+
+
+
+theme: jekyll-theme-minimal
